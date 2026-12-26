@@ -1,0 +1,55 @@
+OBSIDIAN BROWSER — PROPRIETARY PERSONAL-USE LICENSE (EULA)
+Copyright (c) 2026 Obsidian. All Rights Reserved.
+
+By downloading, installing, or using Obsidian Browser ("the Software"), you agree
+to the terms of this License. If you do not agree, do not install or use the Software.
+
+1. GRANT OF LICENSE (PERSONAL USE ONLY)
+   Obsidian grants you a limited, revocable, non-exclusive, non-transferable,
+   non-sublicensable license to download, install, and run the Software free of
+   charge solely for your own personal, non-commercial use.
+
+2. STRICT RESTRICTIONS
+   Except where expressly permitted by applicable law, you may NOT:
+   (a) Commercial Use: Use the Software for any commercial, business, enterprise,
+       or revenue-generating purpose without prior written permission from Obsidian.
+   (b) Redistribution: Redistribute, re-host, mirror, sell, rent, lease, sublicense,
+       bundle, or share copies of the Software or its installer with any third party.
+       All downloads must come exclusively from official Obsidian distribution channels.
+   (c) Modification & Copying: Copy, modify, adapt, translate, patch, rebrand, or
+       create derivative works based on the Software or any part of it.
+   (d) Reverse Engineering: Decompile, disassemble, reverse engineer, or attempt to
+       extract source code, internal assets, or proprietary components from the
+       Software.
+   (e) Removal of Notices: Remove, alter, or obscure any copyright, trademark,
+       branding, or proprietary notices in the Software.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. Obsidian retains all right, title, and
+   interest in and to the Software, including all proprietary source code, binaries,
+   artwork, icons, branding, and documentation.
+
+4. THIRD-PARTY OPEN-SOURCE COMPONENTS
+   The Software incorporates third-party open-source components, including the
+   Chromium Embedded Framework (CEF) and Chromium. Those third-party components
+   remain governed by their own respective licenses, provided alongside the
+   Software in CEF_LICENSE.txt and CHROMIUM_CREDITS.html. Nothing in this License
+   limits your rights under those third-party licenses as they apply solely to
+   those components.
+
+5. TERMINATION
+   This License terminates automatically without notice if you violate any of its
+   terms. Upon termination, you must stop using the Software and delete all copies
+   in your possession.
+
+6. DISCLAIMER OF WARRANTY ("AS IS")
+   THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. YOU USE THE SOFTWARE AT YOUR
+   OWN RISK.
+
+7. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL OBSIDIAN OR ITS
+   AUTHORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL,
+   OR EXEMPLARY DAMAGES ARISING OUT OF OR IN CONNECTION WITH THE USE OR INABILITY
+   TO USE THE SOFTWARE.
